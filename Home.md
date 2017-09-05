@@ -2,17 +2,18 @@ Documentation of ppaxe.core classes.
 
 # Table of Contents
 
-[PMQuery](#PMQuery)  
-[Article](#Article) 
-[Sentence](#Sentence)
-[Protein](#Protein)
-[InteractionCandidate](#InteractionCandidate)
-[ReportSummary](#ReportSummary)
-[ProteinSummary](#ProteinSummary)
-[GraphSummary](#GraphSummary)
+* [PMQuery](#PMQuery)  
+* [Article](#Article) 
+* [Sentence](#Sentence)
+* [Protein](#Protein)
+* [InteractionCandidate](#InteractionCandidate)
+* [ReportSummary](#ReportSummary)
+* [ProteinSummary](#ProteinSummary)
+* [GraphSummary](#GraphSummary)
 
 
 <a name="PMQuery"/>
+
 # PMQuery
 
 #### `annotate()`
@@ -169,6 +170,7 @@ Writes a markdown with the report to outfile.
 
 
 <a name="Article"/>
+
 # Article
 
 #### `annotate()`
@@ -321,6 +323,7 @@ Writes a markdown with the report to outfile.
 
 
 <a name="Sentence"/>
+
 # Sentence
 
 #### `annotate()`
@@ -434,6 +437,7 @@ Writes a markdown with the report to outfile.
 
 
 <a name="Protein"/>
+
 # Protein
 
 #### `annotate()`
@@ -650,6 +654,7 @@ Writes a markdown with the report to outfile.
 
 
 <a name="ReportSummary"/>
+
 # ReportSummary
 
 #### `create_pdf(outfile)`
@@ -730,6 +735,7 @@ Writes a markdown with the report to outfile.
 
 
 <a name="ProteinSummary"/>
+
 # ProteinSummary
 
 #### `graph_to_json()`
@@ -786,6 +792,7 @@ Reverse (smaller to bigger) if False.
 
 
 <a name="GraphSummary"/>
+
 # GraphSummary
 
 #### `graph_to_json()`
