@@ -1,4 +1,4 @@
-Documentation of ppaxe.core classes.
+Documentation of ppaxe.core and ppaxe.report classes.
 
 # Table of Contents
 
@@ -247,7 +247,7 @@ GraphSummary object of the analysis.
 
 #### `create_pdf(outfile)`
 
-Creates a pdf out of a markdown file.
+Creates a pdf out of an html file.
 
 - **`outfile`** `str` `required` `no default`
 
@@ -263,7 +263,7 @@ Filename of the output file. Will append ".html" or ".pdf".
 
 #### `write_html(outfile)`
 
-Writes a markdown with the report to outfile.
+Writes an html with the report to outfile.
 
 - **`outfile`** `str` `required` `no default`
 
@@ -297,8 +297,7 @@ Makes the summary of the proteins found using the NER
 
 #### `table_to_html(sorted_by="totalcount", reverse=True)`
 
-Returns an html string with the desired count table by converting
-the markdown table to html.
+Returns an html string with the desired protein count table.
 
 - **`sorted_by`** `str` `optional` `default = "totalcount"`
 
@@ -309,22 +308,6 @@ left hand side of interaction (sorted_by="left") or righ hand side (sorted_by="r
 - **`reverse`** `bool` `optional` `default = True`
 
 Sort proteins in reverse order (from bigger to smaller) according to the sorted_by rule if True.
-Reverse (smaller to bigger) if False.
-
-#### `table_to_md(sorted_by="totalcount", reverse=True)`
-
-Returns a string with the table in Markdown with proteins sorted by
-sorted_by.
-
-- **`sorted_by`** `str` `optional` `default = "totalcount"`
-
-   Sort table by total number of ocurrences of protein in sentences (sorted_by="totalcount"),
-by total number of ocurrences in interactions (sorted_by="int_count"), by ocurrences in
-left hand side of interaction (sorted_by="left") or righ hand side (sorted_by="right").
-
-- **`reverse`** `bool` `optional` `default = True`
-
-   Sort proteins in reverse order (from bigger to smaller) according to the sorted_by rule if True.
 Reverse (smaller to bigger) if False.
 
 
@@ -377,7 +360,3 @@ Makes the summary of the interactions retrieved.
 #### `table_to_html()`
 
 Returns a string in html with the interactions sorted by votes/confidence
-
-#### `table_to_md()`
-
-Returns a string in markdown with the interactions sorted by votes/confidence
