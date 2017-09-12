@@ -52,6 +52,9 @@ PubMed identifier of the article.
 ### **`pmcid`**: `str` `no default`
 PubMedCentral identifier of the article.
 
+### **`journal`**: `str` `no default`
+Journal id of the article.
+
 ### **`fulltext`**: `str` `no default`
 Whole text of the article.
 
